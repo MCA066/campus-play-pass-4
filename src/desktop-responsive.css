@@ -1,0 +1,162 @@
+
+/* Desktop and laptop layout: a fluid shell, consistent gutters, viewport-sized
+   hero, and content-driven grids. Phone layout remains in mobile-first.css. */
+.desktop-more{display:none!important}
+@media(min-width:761px){
+ :root{--shell-gutter:clamp(20px,2.7vw,48px);--desktop-header:72px;--desktop-gap:clamp(14px,1.4vw,24px)}
+ #root{min-height:100dvh}
+ #root :is(.cp2,.page-wrap){width:100%;max-width:1660px;margin-inline:auto;padding-inline:var(--shell-gutter);padding-top:clamp(22px,2.3vw,38px);padding-bottom:48px;min-height:calc(100dvh - var(--desktop-header));background-color:transparent}
+ #root :is(.cmp-page,.hof-page,.oc-page){max-width:1500px}
+ #root .top{height:var(--desktop-header);padding-inline:clamp(15px,2vw,38px);gap:clamp(9px,1vw,20px);display:flex;align-items:center;justify-content:space-between;z-index:25}
+ #root .top .brand{font-size:clamp(17px,1.4vw,21px);gap:9px}
+ #root .top .brand-mark{width:38px;height:38px;flex:none}
+ #root .toplinks{display:flex;flex:1 1 auto;min-width:0;justify-content:center;align-items:center;gap:clamp(3px,.5vw,9px);margin:0}
+ #root .toplinks button{flex:0 1 auto;min-width:0;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:7px clamp(5px,.6vw,12px);font-size:clamp(11px,.85vw,13px);white-space:nowrap;line-height:1.15}
+ #root .toplinks button svg{width:19px;height:19px;flex:none}
+ #root .toplinks button:focus-visible{outline-offset:1px}
+ #root .top-actions{flex:0 0 auto;margin:0;gap:9px}
+ #root .top-actions>.notification,#root .top-actions>.avatar{display:grid;flex:none;width:40px;height:40px}
+ #root .top-actions>.profile-select{display:block;max-width:clamp(90px,9vw,160px);min-width:0;font-size:13px;text-overflow:ellipsis}
+ #root .top .mobile-menu{display:none}
+ #root .mobile-nav{top:var(--desktop-header);bottom:auto;max-height:calc(100dvh - var(--desktop-header) - 18px);overflow:auto;z-index:24}
+ #root .mobile-bottom-nav{display:none}
+ /* Arena: fill the available content area without using viewport-sized padding twice. */
+ #root .cp2-dashboard{padding-top:clamp(18px,2vw,32px)}
+ #root .arena-hero{width:100%;min-height:clamp(380px,60vh,570px);grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);border-radius:24px;gap:0}
+ #root .arena-hero-copy{padding:clamp(28px,3.3vw,60px)}
+ #root .arena-hero h1{font-size:clamp(46px,5.15vw,83px);line-height:1.02;letter-spacing:-.055em;margin:10px 0 16px}
+ #root .arena-hero-copy p{font-size:clamp(15px,1.25vw,19px);max-width:490px;margin:0 0 22px}
+ #root .arena-index{margin-top:18px}
+ #root .arena-selector{margin-top:22px}
+ #root .arena-selector button{min-height:39px}
+ #root .arena-hero-actions{gap:10px}
+ #root .arena-hero-actions button{min-height:44px}
+ #root .arena-visual{min-height:0;height:auto;aspect-ratio:auto;align-self:stretch}
+ #root .arena-stage{inset:0}
+ #root .arena-scene-controls button{width:40px;height:40px}
+ #root .arena-visual-index{font-size:clamp(76px,7vw,126px)}
+ #root .arena-section-head{margin-top:clamp(26px,3vw,40px)}
+ #root :is(.cp2-modes,.cp2-match-grid,.cp2-content-grid){grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--desktop-gap)}
+ #root .cp2-mode,#root .cp2-mode.cp2-compete{min-height:190px;padding:clamp(20px,2.3vw,36px)}
+ #root .cp2-mode h2{font-size:clamp(23px,2vw,30px)}
+ #root .cp2-sports{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--desktop-gap)}
+ #root .cp2-sports .cp2-sport{min-height:0;aspect-ratio:1.9}
+ #root .cp2-sports .cp2-sport strong{font-size:clamp(16px,1.5vw,23px)}
+ #root .cp2-stats{gap:var(--desktop-gap)}
+ #root .cp2-stats>div{padding:clamp(16px,1.8vw,26px)}
+ #root .cp2-dashboard .cp2-stats strong{font-size:clamp(29px,3vw,44px)}
+ #root .cp2-list-heading{gap:10px;flex-wrap:wrap}
+ #root .cp2-list-row{min-height:66px}
+ #root .cp2-news-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--desktop-gap)}
+ #root .cp2-news-card img{height:auto;aspect-ratio:16/9;object-fit:cover}
+ /* Consistent page hierarchy and responsive data grids. */
+ #root :is(.page-intro,.cp2-section-head,.section-head,.panel-head,.tour-detail-heading,.cmp-section-title,.oc-heading,.hof-toolbar){gap:14px;min-width:0;flex-wrap:wrap}
+ #root :is(.page-intro h1,.cp2-page-title h1,.cmp-heading h1,.hof-heading h1,.oc-heading h1,.dash-topline h1){font-size:clamp(32px,3.1vw,48px);line-height:1.12;letter-spacing:-.045em}
+ #root :is(.page-intro h2,.section-head h2,.panel-head h2,.cmp-section-title h2){font-size:clamp(22px,1.8vw,28px)}
+ #root :is(.team-grid,.match-grid){grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:var(--desktop-gap)}
+ #root :is(.tournament-grid,.score-grid,.news-grid,.national-team-grid,.national-team-rail){grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:var(--desktop-gap)}
+ #root :is(.directory-player-grid,.featured-player-grid,.featured-player-rail){grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:var(--desktop-gap)}
+ #root :is(.tournament-card,.team-card,.match-card,.news-card,.live-card,.directory-player-card){min-width:0;overflow-wrap:anywhere}
+ #root .directory-player-card .player-card-photo{aspect-ratio:4/5;height:auto;max-height:330px}
+ #root .player-profile-page{max-width:1060px;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+ #root .player-profile-photo{height:auto;min-height:360px}
+ #root .featured-story{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+ #root .featured-image{min-height:280px;max-height:420px;height:100%}
+ #root .news-card-image{height:auto;aspect-ratio:16/9}
+ #root .article-page{max-width:1050px}
+ #root .article-content{max-width:800px;padding:clamp(24px,3vw,44px)}
+ #root .article-content>p:not(.article-summary){font-size:17px;line-height:1.8}
+ #root :is(.tour-overview-grid,.score-control-grid,.dash-content-grid){grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:var(--desktop-gap)}
+ #root .dashboard{width:100%;max-width:1660px;margin-inline:auto;display:grid;grid-template-columns:clamp(195px,18vw,250px) minmax(0,1fr);background:transparent}
+ #root .dash-main{min-width:0;max-width:100%;padding:clamp(20px,3vw,44px)}
+ #root .dash-side{min-width:0}
+ #root .dash-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+ #root .dash-stats>div{min-width:0}
+ #root .fixture-row{grid-template-columns:minmax(95px,130px) minmax(0,1fr) auto;gap:12px}
+ #root .fixture-versus{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+ #root .fixture-actions{min-width:0;max-width:100%;grid-column:auto}
+ #root .fixture-result-form{max-width:100%;flex-wrap:wrap}
+ #root .score-teams{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+ #root .quick-score-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #root .quick-score-grid button{min-height:48px}
+ /* Comparison: aligned portraits, no oversized empty photo area. */
+ #root .cmp-duel{grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr);gap:var(--desktop-gap)}
+ #root .cmp-photo.cp-portrait-frame{height:clamp(235px,27vh,390px);padding:14px}
+ #root .cmp-vs{margin-top:clamp(150px,17vh,215px)}
+ #root .cmp-player label{padding:16px}
+ #root .cmp-player select{min-height:44px;font-size:15px}
+ #root .cmp-identity{padding:18px}
+ #root .cmp-identity h2{font-size:clamp(23px,2vw,31px)}
+ #root .cmp-kpis{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--desktop-gap)}
+ #root .cmp-kpis strong{font-size:clamp(25px,2.7vw,38px)}
+ #root .cmp-metric-side strong{font-size:clamp(18px,1.5vw,24px)}
+ #root .cmp-stat-group .cmp-metric{padding:14px 22px}
+ #root .cmp-data-table{min-width:0}
+ #root .cmp-data-table th,#root .cmp-data-table td{overflow-wrap:anywhere}
+ #root .hof-grid,#root .hof-bottom{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--desktop-gap)}
+ #root .hof-portrait{height:clamp(240px,34vh,390px)}
+ /* Active chess: put gameplay above lobby, keep the complete board within a normal laptop viewport. */
+ #root .oc-page{display:flex;flex-direction:column;gap:16px}
+ #root .oc-page>*{margin-top:0;margin-bottom:0;min-width:0}
+ #root .oc-playing .oc-heading{order:-2}
+ #root .oc-playing .oc-game{order:-1}
+ #root .oc-game{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(260px,.85fr);gap:var(--desktop-gap);align-items:start}
+ #root .oc-board-panel{width:100%;max-width:min(690px,max(340px,calc(100dvh - 180px)));margin-inline:auto;padding:14px}
+ #root .oc-board{width:100%;aspect-ratio:1}
+ #root .oc-piece{font-size:clamp(24px,10.8cqi,75px)}
+ #root .oc-player{gap:10px;padding:8px 2px}
+ #root .oc-board-status{padding:5px 0 8px}
+ #root .oc-side{padding:clamp(16px,2vw,25px)}
+ #root .oc-moves{max-height:clamp(150px,36vh,390px)}
+ #root .oc-lobby{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}
+ #root .oc-account form{display:flex;flex-wrap:wrap;align-items:end}
+ #root .oc-account label{flex:1 1 180px;min-width:0}
+ #root .oc-history-row{flex-wrap:wrap}
+ #root .oc-history-row>div:first-child{flex:1 1 240px}
+ #root :is(.btn,.cp2-primary,.cp2-secondary){min-height:42px;white-space:normal;height:auto}
+ #root :is(input:not([type=checkbox]):not([type=radio]),select,textarea){max-width:100%;min-width:0}
+ #root .modal-backdrop{padding:20px}
+ #root :is(.modal,.confirm-card,.team-detail-modal){max-height:calc(100dvh - 40px);overflow-y:auto}
+ #root footer{padding:24px var(--shell-gutter);gap:16px;flex-wrap:wrap;font-size:13px}
+}
+@media(min-width:761px) and (max-width:1399px){
+ #root .toplinks .desktop-secondary{display:none}
+ #root .toplinks .desktop-more{display:flex!important}
+ #root .mobile-nav{display:block!important;left:auto;right:clamp(14px,2vw,30px);width:min(360px,calc(100% - 28px));border:1px solid var(--app-line);border-radius:0 0 16px 16px;box-shadow:0 18px 50px #0008}
+ #root .mobile-nav button{padding:12px 18px;min-height:45px}
+ #root .mobile-profile{padding:12px 18px}
+ #root .mobile-profile select{max-width:100%;width:100%;min-height:40px}
+}
+@media(min-width:761px) and (max-width:1050px){
+ #root .top-actions>.profile-select,#root .top-actions>.notification{display:none}
+ #root .toplinks{gap:3px}
+ #root .toplinks button{padding-inline:7px;font-size:11px}
+ #root .top .brand{font-size:16px}
+ #root .arena-hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:390px}
+ #root .arena-hero-copy{padding:25px}
+ #root .arena-hero h1{font-size:clamp(38px,5.6vw,58px)}
+ #root .arena-hero-actions{gap:8px}
+ #root .arena-hero-actions button{font-size:13px}
+ #root :is(.tour-overview-grid,.score-control-grid,.dash-content-grid){grid-template-columns:minmax(0,1fr)}
+ #root .fixture-row{grid-template-columns:minmax(0,1fr)}
+ #root .fixture-actions{justify-content:flex-start}
+ #root .oc-game{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+ #root .oc-board-panel{max-width:100%}
+ #root .cmp-kpis strong{font-size:25px}
+}
+@media(min-width:761px) and (max-height:780px){
+ #root .arena-hero{min-height:clamp(355px,58vh,465px)}
+ #root .arena-hero-copy{padding-block:24px}
+ #root .arena-hero h1{font-size:clamp(43px,4.7vw,72px)}
+ #root .arena-selector{margin-top:15px}
+ #root .arena-hero-meta{margin-top:12px}
+}
+@media(min-width:1400px){
+ #root .toplinks button{min-width:0}
+ #root .mobile-nav{display:none!important}
+}
+@media(min-width:1920px){
+ #root .top{padding-inline:max(32px,calc((100% - 1840px)/2))}
+ #root .toplinks button{font-size:13px}
+ #root .arena-hero{min-height:570px}
+}
