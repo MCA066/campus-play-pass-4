@@ -17,6 +17,7 @@ import { OnlineChess } from './online-chess.jsx';
 import './arena-design.css';
 import './mobile-first.css';
 import './desktop-responsive.css';
+import './typography.css';
 
 const basePath=import.meta.env.BASE_URL==='./'?'':import.meta.env.BASE_URL.replace(/\/$/,'');
 const routePath=path=>`${basePath}${path==='/'?'/':path}`;

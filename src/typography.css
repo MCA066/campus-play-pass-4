@@ -1,0 +1,68 @@
+
+/* Readability system, independent of theme. Scales with browser font preferences. */
+:root{font-size:100%;--type-body:1rem;--type-small:.875rem;--type-caption:.8125rem;--type-title:clamp(1.8rem,2.6vw,3rem);--type-section:clamp(1.25rem,1.65vw,1.7rem);--app-muted:#d2c9df}
+body{font-family:'DM Sans',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:var(--type-body);line-height:1.6;font-weight:400;font-optical-sizing:auto;font-synthesis:weight;text-rendering:optimizeLegibility}
+#root{font-size:var(--type-body);line-height:1.6}
+#root :is(h1,h2,h3,.brand){font-family:Manrope,'DM Sans',system-ui,sans-serif}
+#root :is(p,li,dd){line-height:1.65}
+#root :is(.cp2 p,.page-intro p,.news-card-body p,.directory-player-copy p,.featured-copy p,.hof-record p,.oc-account p,.oc-archive p,.oc-side p,.cmp-stat-group>p,.help-note,.tournament-note,.profile-separation-note,.editorial-separation,.sample-note,.sample-disclaimer){font-size:1rem;line-height:1.65;color:var(--app-muted)}
+#root :is(.page-intro h1,.cp2-page-title h1,.cmp-heading h1,.hof-heading h1,.oc-heading h1,.dash-topline h1){font-size:var(--type-title);font-weight:800;line-height:1.16;letter-spacing:-.035em}
+#root :is(.section-head h2,.cp2-section-head h2,.panel-head h2,.cmp-section-title h2,.oc-archive h2,.oc-side h2,.hof-section-heading h2){font-size:var(--type-section);font-weight:750;line-height:1.3;letter-spacing:-.025em}
+#root :is(.tournament-card h3,.team-card h3,.match-card h3,.directory-player-copy h3,.news-card h3,.cp2-list-heading h3,.cmp-stat-group h3){font-size:1.125rem;line-height:1.35;font-weight:750;letter-spacing:-.015em}
+#root :is(.btn,.cp2-primary,.cp2-secondary,.arena-ghost,.text-link,.back-link,.cp2-link,.story-read,.player-source-link,.filter-btn){font-size:.9375rem;line-height:1.3;font-weight:650}
+#root :is(.btn,.cp2-primary,.cp2-secondary){height:auto;min-height:44px;white-space:normal;padding-block:10px}
+#root :is(.btn.compact,.btn.accept,.btn.join,.btn.joined,.fixture-actions>.btn,.fixture-result-form .btn,.entry-row .btn,.score-actions .btn,.football-actions .btn){min-height:40px;font-size:.875rem;padding-block:8px}
+#root :is(.form-body label,.field-label,.fixture-result-form label,.roster-controls label,.cp2 label,.oc-account label,.oc-lobby label,.cmp-player label){font-size:.9375rem;line-height:1.45}
+#root :is(input:not([type=checkbox]):not([type=radio]),select,textarea){font-family:inherit;font-size:1rem;line-height:1.4;min-height:44px}
+#root :is(.searchbox,.hof-search){height:auto;min-height:46px}
+#root :is(.searchbox input,.hof-search input){min-height:40px}
+#root :is(.sport-label,.tour-sport,.status,.tour-status,.entry-status,.recruit-tag,.cp2-status,.sample-badge,.host-line,.match-info,.team-details,.player-count,.player-count small,.player-role,.score-status,.fixture-round,.score-teams span,.score-teams small,.event-row small,.request-row small,.schedule-row small,.article-meta,.news-card-body>small,.directory-player-copy .sport-label,.cp2-match-meta,.cp2-detail,.cp2-stats span){font-size:var(--type-small);line-height:1.5}
+#root :is(.fixture-versus b,.entry-row b,.event-row b,.request-row b,.schedule-row b,.roster-person>b,.live-score-line b){font-size:.9375rem;font-weight:650}
+#root :is(.arena-kicker,.arena-index,.arena-hero-meta,.eyebrow){font-size:var(--type-caption);letter-spacing:.07em;line-height:1.45}
+#root .arena-selector button{font-size:.875rem;line-height:1.3}
+#root .arena-selector button span{font-size:.75rem}
+#root .arena-stage-caption{font-size:.75rem;letter-spacing:.055em}
+#root .arena-hero-copy p{font-size:clamp(1rem,1.35vw,1.1875rem);line-height:1.65}
+#root :is(.tour-tabs button,.tour-detail-tabs button,.sport-tabs button,.side-menu button,.cp2-tabs button,.cmp-tabs button,.cmp-presets button,.cmp-section-nav button,.cmp-view-switch button,.hof-tabs button){font-size:.875rem;line-height:1.35;min-height:42px}
+#root :is(.standings-table th,.standings-table td,.cp2-leaderboard th,.cp2-leaderboard td,.cmp-data-table th,.cmp-data-table td){font-size:.875rem;line-height:1.45;font-variant-numeric:tabular-nums}
+#root :is(.cmp-credit,.cmp-sources,.cmp-identity small,.cmp-kpis footer,.h2h-panel footer small,.oc-invite small,.oc-side>small,.oc-history-row small,.hof-expanded small){font-size:var(--type-caption);line-height:1.5}
+#root .cmp-credit{height:48px;min-height:48px;max-height:48px}
+#root :is(.cmp-label,.cmp-label small,.cmp-column-head strong,.cmp-column-head span,.cmp-kpis article>div>span,.h2h-names span,.h2h-split,.oc-status,.oc-board-status){font-size:.875rem;line-height:1.45}
+#root .cmp-kpis strong,#root .cmp-metric-side strong,#root .score-number,#root .cp2-stats strong{font-variant-numeric:tabular-nums;font-weight:750}
+#root .cmp-identity p,#root .cmp-achievement{font-size:.9375rem;line-height:1.5}
+#root .oc-footnote,#root .cp2-photo-credits{font-size:var(--type-caption)!important;line-height:1.55}
+#root .oc-player{font-size:1rem}
+#root .oc-moves>div{font-size:1rem}
+#root :is(.team-details,.team-card-actions,.tour-card-actions,.host-controls,.score-actions,.fixture-actions,.roster-add-row,.request-row,.entry-row){flex-wrap:wrap}
+#root :is(.fixture-result-form input,.fixture-result-form select,.substitution-fields input){height:auto;min-height:44px}
+#root .side-menu button{height:auto;min-height:44px}
+#root .toplinks button{font-size:clamp(.8125rem,.9vw,.875rem);line-height:1.25;font-weight:650}
+#root .mobile-nav button{font-size:1rem;line-height:1.4}
+#root .mobile-bottom-nav button{font-size:.75rem;line-height:1.2}
+#root :is(.schedule-row .status,.request-row .btn){font-size:.8125rem}
+#root .request-row .btn{width:auto;padding-inline:10px}
+#root :is(.score-foot small,.chase-note,.target-strip,.score-nav,.danger-zone small,.registration-status p,.announcement small,.form-footnote){font-size:.875rem;line-height:1.5}
+#root .article-content>p:not(.article-summary){font-size:1.0625rem;line-height:1.8}
+@media(min-width:761px) and (max-width:1399px){#root .toplinks button{font-size:.8125rem;padding-inline:6px}}
+@media(min-width:761px) and (max-width:900px){#root .toplinks button{font-size:.75rem;padding-inline:4px}}
+@media(max-width:760px){
+ :root{--type-title:clamp(1.75rem,7vw,2.25rem);--type-section:clamp(1.25rem,5.3vw,1.5rem)}
+ #root .arena-hero h1{font-size:clamp(2.25rem,10vw,3.5rem);line-height:1.06}
+ #root .arena-kicker,#root .arena-index,#root .arena-hero-meta{font-size:.75rem;letter-spacing:.05em}
+ #root .arena-stage-caption{font-size:.625rem}
+ #root .arena-selector button{font-size:.8125rem;gap:4px;padding-inline:4px}
+ #root .arena-selector button span{font-size:.6875rem}
+ #root .arena-hero-copy p{font-size:1rem}
+ #root .cmp-identity h2{font-size:clamp(1rem,4.6vw,1.25rem);line-height:1.25}
+ #root .cmp-identity p,#root .cmp-achievement{font-size:.8125rem}
+ #root .cmp-tabs button,#root .hof-tabs button{font-size:.8125rem;padding-inline:4px}
+ #root .cmp-credit{font-size:.75rem}
+ #root .cmp-label,#root .cmp-column-head strong{font-size:.8125rem}
+ #root .cp2-stats span{font-size:.8125rem}
+ #root .oc-board-actions button{font-size:.8125rem;padding-inline:5px}
+ #root .directory-player-copy h3{font-size:1rem}
+ #root .directory-player-copy p{font-size:.875rem}
+ #root .cp2-sports .cp2-sport strong{font-size:clamp(.8125rem,3.6vw,1rem)}
+ #root .article-content>p:not(.article-summary){font-size:1rem;line-height:1.75}
+}
+@media(max-width:370px){#root .arena-selector button{font-size:.75rem;gap:3px}#root .arena-selector button span{display:none}#root .oc-board-actions button{font-size:.75rem}#root .mobile-bottom-nav button{font-size:.6875rem}}

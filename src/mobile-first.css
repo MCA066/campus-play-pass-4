@@ -12,7 +12,7 @@ html{background:var(--app-bg);-webkit-text-size-adjust:100%;text-size-adjust:100
 #root :is(.standings-wrap,.cmp-table-wrap,.cp2-leaderboard,.side-menu,.tour-tabs,.tour-detail-tabs){max-width:100%;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch}
 #root :is(.cp2-card,.dash-panel,.cmp-identity,.hof-record-body,.directory-player-copy,.team-card-content,.oc-side,.oc-history-row,.news-card-body,.fixture-versus){overflow-wrap:anywhere}
 .mobile-bottom-nav{display:none}
-.oc-board-status{font-size:12px;color:var(--app-gold);text-align:center;padding:5px 8px 9px;font-weight:700}
+.oc-board-status{font-size:.8125rem;color:var(--app-gold);text-align:center;padding:5px 8px 9px;font-weight:700}
 #root .oc-board{grid-template-rows:repeat(8,minmax(0,1fr));container-type:inline-size}
 #root .oc-square{height:100%;aspect-ratio:1;touch-action:manipulation}
 #root .oc-piece{font-size:clamp(22px,10.4cqi,70px)}
@@ -38,7 +38,7 @@ html{background:var(--app-bg);-webkit-text-size-adjust:100%;text-size-adjust:100
  #root .top .mobile-menu{display:grid;width:44px;height:44px}
  #root .top .mobile-menu:focus-visible,#root .mobile-bottom-nav button:focus-visible{outline-offset:-3px}
  #root .mobile-bottom-nav{position:fixed;bottom:0;inset-inline:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;gap:2px;padding:5px 7px calc(5px + env(safe-area-inset-bottom,0px));height:calc(var(--mobile-nav-height) + env(safe-area-inset-bottom,0px));background:var(--app-nav);background:color-mix(in srgb,var(--app-nav) 94%,transparent);backdrop-filter:blur(18px);border-top:1px solid var(--app-line);box-shadow:0 -8px 25px #0005;z-index:24}
- #root .mobile-bottom-nav button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;min-width:0;min-height:48px;padding:4px 1px;border:1px solid transparent;border-radius:11px;color:var(--app-muted);background:transparent;font-size:10px;font-weight:700;line-height:1.2;touch-action:manipulation}
+ #root .mobile-bottom-nav button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;min-width:0;min-height:48px;padding:4px 1px;border:1px solid transparent;border-radius:11px;color:var(--app-muted);background:transparent;font-size:.8125rem;font-weight:700;line-height:1.2;touch-action:manipulation}
  #root .mobile-bottom-nav button.active{border-color:var(--app-line);background:var(--app-accent-soft);color:var(--app-text)}
  #root .mobile-bottom-nav button.active svg{filter:drop-shadow(0 0 5px #f3cf8266)}
  #root .mobile-nav{z-index:24;top:calc(var(--mobile-header-height) + env(safe-area-inset-top,0px));bottom:auto;max-height:calc(100dvh - var(--mobile-header-height) - var(--mobile-nav-height) - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));overflow-y:auto;border-bottom:1px solid var(--app-line);overscroll-behavior:contain}
@@ -64,14 +64,14 @@ html{background:var(--app-bg);-webkit-text-size-adjust:100%;text-size-adjust:100
  #root .arena-hero-copy{padding:22px 18px 0}
  #root .arena-hero h1{font-size:clamp(36px,10.7vw,60px);line-height:1.01;letter-spacing:-.06em;margin:8px 0 12px;max-width:100%}
  #root .arena-hero-copy p{font-size:15px;line-height:1.55;margin-bottom:16px}
- #root .arena-index{margin-top:13px;font-size:10px}
- #root .arena-kicker{font-size:10px;letter-spacing:.13em}
+ #root .arena-index{margin-top:13px;font-size:.8125rem}
+ #root .arena-kicker{font-size:.8125rem;letter-spacing:.13em}
  #root .arena-hero-actions{display:grid;grid-template-columns:1fr;gap:8px;width:100%}
  #root .arena-hero-actions button{width:100%;justify-content:center;font-size:14px}
  #root .arena-selector{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:5px;margin-top:14px}
- #root .arena-selector button{min-width:0;min-height:44px;padding:8px 4px;justify-content:center;font-size:12px;touch-action:manipulation}
- #root .arena-selector button span{font-size:9px}
- #root .arena-hero-meta{font-size:9px;margin-top:12px;letter-spacing:.05em}
+ #root .arena-selector button{min-width:0;min-height:44px;padding:8px 4px;justify-content:center;font-size:.8125rem;touch-action:manipulation}
+ #root .arena-selector button span{font-size:.8125rem}
+ #root .arena-hero-meta{font-size:.8125rem;margin-top:12px;letter-spacing:.05em}
  #root .arena-visual{height:clamp(250px,77vw,365px);min-height:0;aspect-ratio:auto}
  #root .arena-stage{inset:0 0 8px}
  #root .arena-visual-index{font-size:70px}
@@ -93,7 +93,7 @@ html{background:var(--app-bg);-webkit-text-size-adjust:100%;text-size-adjust:100
  #root .cp2-stats{gap:7px}
  #root .cp2-stats>div{padding:12px 6px;text-align:center;min-width:0;border-radius:12px}
  #root .cp2-dashboard .cp2-stats strong{font-size:clamp(23px,7vw,34px)}
- #root .cp2-stats span{font-size:11px;overflow-wrap:anywhere}
+ #root .cp2-stats span{font-size:.8125rem;overflow-wrap:anywhere}
  #root .cp2-list-card{padding:0}
  #root .cp2-list-heading{padding:13px;flex-wrap:wrap;gap:8px}
  #root .cp2-list-heading h3{font-size:16px}
@@ -110,11 +110,11 @@ html{background:var(--app-bg);-webkit-text-size-adjust:100%;text-size-adjust:100
  #root .cmp-heading{align-items:center}
  #root .cmp-heading>svg{flex:none;width:28px}
  #root .cmp-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
- #root .cmp-tabs button{padding:8px 3px;font-size:12px}
- #root .cmp-tabs span{font-size:10px;margin-left:3px}
+ #root .cmp-tabs button{padding:8px 3px;font-size:.8125rem}
+ #root .cmp-tabs span{font-size:.8125rem;margin-left:3px}
  #root .cmp-presets{display:flex;flex-wrap:wrap;gap:6px}
  #root .cmp-presets strong{width:100%}
- #root .cmp-presets button{font-size:12px;padding:8px 10px}
+ #root .cmp-presets button{font-size:.8125rem;padding:8px 10px}
  #root .cmp-duel{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
  #root .cmp-player:first-child{grid-column:1;grid-row:2}
  #root .cmp-player:last-child{grid-column:2;grid-row:2}
@@ -125,7 +125,7 @@ html{background:var(--app-bg);-webkit-text-size-adjust:100%;text-size-adjust:100
  #root .cmp-photo.cp-portrait-frame{height:clamp(125px,45vw,250px);padding:5px}
  #root .cmp-identity{padding:9px;gap:5px}
  #root .cmp-identity h2{font-size:clamp(15px,4.3vw,20px);line-height:1.2}
- #root .cmp-identity p,#root .cmp-achievement{font-size:12px}
+ #root .cmp-identity p,#root .cmp-achievement{font-size:.8125rem}
  #root .cmp-achievement svg{width:14px}
  #root .cmp-credit{height:42px;min-height:42px;max-height:42px;padding:5px 8px}
  #root .cmp-kpis{grid-template-columns:minmax(0,1fr);gap:8px}
@@ -134,8 +134,8 @@ html{background:var(--app-bg);-webkit-text-size-adjust:100%;text-size-adjust:100
  #root .cmp-kpis strong{font-size:26px}
  #root .cmp-stat-group .cmp-metric{gap:6px;padding:12px 9px;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr)}
  #root .cmp-metric-side strong{font-size:clamp(15px,4.3vw,19px)}
- #root .cmp-label{font-size:12px}
- #root .cmp-section-nav button{font-size:12px}
+ #root .cmp-label{font-size:.8125rem}
+ #root .cmp-section-nav button{font-size:.8125rem}
  #root .cmp-data-table{min-width:410px}
  #root .h2h-panel{padding:13px}
  #root .h2h-panel header{flex-wrap:wrap}
@@ -148,7 +148,7 @@ html{background:var(--app-bg);-webkit-text-size-adjust:100%;text-size-adjust:100
  #root .oc-playing .oc-heading{order:-2}
  #root .oc-heading{flex-direction:row;align-items:center;gap:8px}
  #root .oc-heading p{font-size:13px}
- #root .oc-status{font-size:12px;overflow-wrap:anywhere}
+ #root .oc-status{font-size:.8125rem;overflow-wrap:anywhere}
  #root :is(.oc-account,.oc-lobby,.oc-archive,.oc-side,.oc-board-panel){padding:13px;border-radius:14px}
  #root .oc-account form{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
  #root .oc-account label{min-width:0;width:100%;font-size:14px}
@@ -168,9 +168,9 @@ html{background:var(--app-bg);-webkit-text-size-adjust:100%;text-size-adjust:100
  #root .oc-square small{font-size:8px;line-height:1}
  #root .oc-player{padding:9px 4px;gap:8px;font-size:14px;overflow-wrap:anywhere}
  #root .oc-player span{flex:none}
- #root .oc-board-status{font-size:12px;padding:7px 4px}
+ #root .oc-board-status{font-size:.8125rem;padding:7px 4px}
  #root .oc-board-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
- #root .oc-board-actions button{min-height:44px;padding:6px 4px;justify-content:center;font-size:12px}
+ #root .oc-board-actions button{min-height:44px;padding:6px 4px;justify-content:center;font-size:.8125rem}
  #root .oc-moves{max-height:220px}
  #root .oc-history-row{flex-direction:column;align-items:stretch}
  #root .oc-history-row .oc-actions{display:flex;flex-wrap:wrap;gap:6px}
@@ -215,7 +215,7 @@ html{background:var(--app-bg);-webkit-text-size-adjust:100%;text-size-adjust:100
  #root .substitution-fields{flex-wrap:wrap}
  #root .substitution-fields input{flex:1 1 100px;min-width:0}
  #root .hof-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%}
- #root .hof-tabs button{padding:8px 4px;font-size:12px;justify-content:center;gap:5px}
+ #root .hof-tabs button{padding:8px 4px;font-size:.8125rem;justify-content:center;gap:5px}
  #root .hof-tabs button svg{width:16px}
  #root .hof-record-body{padding:15px}
  #root .hof-portrait{height:clamp(200px,68vw,345px)}
@@ -239,7 +239,7 @@ html{background:var(--app-bg);-webkit-text-size-adjust:100%;text-size-adjust:100
  :root{--shell-gutter:10px}
  #root .arena-hero-copy{padding:17px 13px 0}
  #root .arena-hero h1{font-size:34px}
- #root .arena-selector button{font-size:11px;gap:3px}
+ #root .arena-selector button{font-size:.8125rem;gap:3px}
  #root .arena-visual{height:255px}
  #root .cp2-sport-icon{width:29px;height:29px}
  #root .cp2-sports .cp2-sport{min-height:110px}
@@ -247,7 +247,7 @@ html{background:var(--app-bg);-webkit-text-size-adjust:100%;text-size-adjust:100
  #root .cmp-player select{font-size:16px}
  #root .cmp-identity h2{font-size:15px}
  #root .oc-board-panel{padding:5px}
- #root .oc-board-actions button{font-size:11px}
+ #root .oc-board-actions button{font-size:.8125rem}
 }
 @media (max-height:500px) and (orientation:landscape){
  #root .mobile-bottom-nav{position:static}

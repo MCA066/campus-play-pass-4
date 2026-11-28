@@ -130,7 +130,7 @@
 @media(min-width:761px) and (max-width:1050px){
  #root .top-actions>.profile-select,#root .top-actions>.notification{display:none}
  #root .toplinks{gap:3px}
- #root .toplinks button{padding-inline:7px;font-size:11px}
+ #root .toplinks button{padding-inline:7px;font-size:.8125rem}
  #root .top .brand{font-size:16px}
  #root .arena-hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:390px}
  #root .arena-hero-copy{padding:25px}
